@@ -1,0 +1,11 @@
+{
+  "asset_id": "fesebepaintings:danill_2",
+  "width": 1,
+  "height": 1,
+  "title": {
+    "translate": "painting.fesebepaintings.danill_2.title"
+  },
+  "author": {
+    "translate": "painting.fesebepaintings.danill_2.author"
+  }
+}

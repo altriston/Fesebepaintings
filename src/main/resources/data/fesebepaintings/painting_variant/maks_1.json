@@ -1,0 +1,11 @@
+{
+  "asset_id": "fesebepaintings:maks_1",
+  "width": 1,
+  "height": 2,
+  "title": {
+    "translate": "painting.fesebepaintings.maks_1.title"
+  },
+  "author": {
+    "translate": "painting.fesebepaintings.maks_1.author"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "asset_id": "fesebepaintings:stepa",
+  "width": 1,
+  "height": 1,
+  "title": {
+    "translate": "painting.fesebepaintings.stepa.title"
+  },
+  "author": {
+    "translate": "painting.fesebepaintings.stepa.author"
+  }
+}

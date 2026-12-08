@@ -1,0 +1,11 @@
+{
+  "asset_id": "fesebepaintings:jora_1",
+  "width": 1,
+  "height": 2,
+  "title": {
+    "translate": "painting.fesebepaintings.jora_1.title"
+  },
+  "author": {
+    "translate": "painting.fesebepaintings.jora_1.author"
+  }
+}

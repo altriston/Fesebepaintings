@@ -1,0 +1,11 @@
+{
+  "asset_id": "fesebepaintings:fsb_15",
+  "width": 4,
+  "height": 4,
+  "title": {
+    "translate": "painting.fesebepaintings.fsb_15.title"
+  },
+  "author": {
+    "translate": "painting.fesebepaintings.fsb_15.author"
+  }
+}

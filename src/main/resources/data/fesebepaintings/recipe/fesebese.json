@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ded",
+    "fgh"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:shield"
+    },
+    "b": {
+      "item": "fesebepaintings:fesebearmor_helmet"
+    },
+    "c": {
+      "item": "minecraft:diamond_sword"
+    },
+    "d": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "e": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "f": {
+      "item": "minecraft:gold_ingot"
+    },
+    "g": {
+      "item": "minecraft:golden_apple"
+    },
+    "h": {
+      "item": "minecraft:emerald"
+    }
+  },
+  "result": {
+    "id": "fesebepaintings:artem_fsb_spawn_egg",
+    "count": 1
+  }
+}

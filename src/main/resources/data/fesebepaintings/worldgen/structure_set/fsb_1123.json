@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "fesebepaintings:fsb_1123",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 50,
+    "separation": 10,
+    "salt": 1365237977
+  }
+}
